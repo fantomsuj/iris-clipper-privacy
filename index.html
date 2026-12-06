@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iris Clipper Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; background: #faf9f6; color: #1b1a17;
+         font: 17px/1.65 ui-serif, Georgia, "Times New Roman", serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .sub { color: #6b6862; font-size: 15px; margin-bottom: 40px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; }
+  p, li { color: #2b2a26; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: #8a4b1f; }
+  code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; background: #eeece6; padding: 1px 5px; border-radius: 4px; }
+  footer { margin-top: 56px; color: #6b6862; font-size: 14px; border-top: 1px solid #e3e0d8; padding-top: 20px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16150f; color: #f2efe6; }
+    .sub, footer { color: #a29e93; }
+    p, li { color: #ddd9cd; }
+    code { background: #2a2823; }
+    footer { border-color: #302d26; }
+    a { color: #e0a173; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Iris Clipper Privacy Policy</h1>
+  <div class="sub">Last updated 5 December 2026 · Applies to the Iris Clipper extension for Chrome</div>
+
+  <p>Iris Clipper saves the pages, chats and videos you choose into your own Iris account at
+  <a href="https://thinkwithiris.com">thinkwithiris.com</a>. This page explains exactly what it reads, what it sends,
+  and what it keeps. Iris is built by Sujay Kolpuru.</p>
+
+  <h2>What Clipper reads</h2>
+  <ul>
+    <li><strong>Only when you ask.</strong> Clipper reads a page when you press the toolbar button, use the right-click menu,
+      press Alt+Shift+D, or paste a link into Iris. It does not scan the pages you browse or the tabs you have open.</li>
+    <li><strong>What it takes from that page:</strong> its title, address, readable text, and the links in its text and
+      references so the saved article keeps its context. If you save a selection, it takes the text you selected.</li>
+    <li><strong>Optional saved-page check.</strong> If you turn on <em>Check whether the active page is already in Iris</em>,
+      Clipper sends the active tab's address to Iris to look it up. It still does not read the page.</li>
+    <li><strong>YouTube.</strong> When you paste a YouTube link into Iris, Clipper fetches that video's public captions, so
+      the video arrives with a transcript.</li>
+    <li><strong>Your own ChatGPT and Claude chats.</strong> When you paste a link to one of your own chats, Clipper reads
+      that one chat using the sign-in already in your browser. Your cookies and sign-in tokens stay in your browser and are
+      never sent to Iris.</li>
+    <li><strong>X bookmarks and Canvas courses.</strong> Read only after you press <em>Save bookmarks</em> or
+      <em>Import course</em>. These are optional and off until you turn them on.</li>
+  </ul>
+
+  <h2>What Clipper sends</h2>
+  <ul>
+    <li>The content you chose to save, to your Iris account, over HTTPS.</li>
+    <li>Nothing else. Clipper has no server of its own and sends your data to no other destination.</li>
+  </ul>
+
+  <h2>What Clipper keeps in your browser</h2>
+  <ul>
+    <li>Your Iris address, and an Inbox-only token that Iris issues to Clipper, in Chrome's local extension storage.</li>
+    <li>Which X bookmarks you already saved, so it does not duplicate them.</li>
+    <li>Local saved-page receipts and note drafts. These stay in extension storage and are cleared when the connection ends.</li>
+    <li>Link titles, addresses and surrounding sentences for the article you are currently saving, in Chrome's session storage
+      while the popup and page controls are open.</li>
+  </ul>
+
+  <h2>Usage stats</h2>
+  <p>Clipper sends Iris usage statistics (installed, connected, saved, highlighted, pinned, and errors) to Iris's own PostHog
+  analytics project, under your Iris account once you connect. These events never include web addresses, page titles, quotes
+  or page text. You can turn them off with <em>Send usage stats to Iris</em> in Clipper's settings.</p>
+
+  <h2>Permissions and why</h2>
+  <ul>
+    <li><code>activeTab</code> reads the tab you save, only when you invoke Clipper.</li>
+    <li><code>tabs</code> clears and restores the saved-page badge, and reads the active tab's address for the optional
+      saved-page check.</li>
+    <li><code>scripting</code> runs that read in the active tab, and the relay script in your Iris tab that hands the saved
+      page to Iris.</li>
+    <li><code>storage</code> keeps the items listed above.</li>
+    <li><code>contextMenus</code> adds the two right-click save items.</li>
+    <li><code>declarativeNetRequestWithHostAccess</code> sets the Origin header on Clipper's own requests to YouTube,
+      ChatGPT and Claude, which reject a <code>chrome-extension://</code> origin. It does not change any tab's traffic.</li>
+    <li><code>alarms</code> runs a once-a-minute check that reloads a developer copy loaded from a git checkout. It does
+      nothing in a store install.</li>
+    <li><code>identity</code> opens the Iris sign-in window for <em>Connect to Iris</em>.</li>
+    <li>Host access to thinkwithiris.com (the app Clipper saves to), youtube.com (public captions), claude.ai and
+      chatgpt.com (the one chat you pasted), and localhost (a developer running Iris locally).</li>
+    <li>Optional host access, requested at runtime one host at a time: a self-hosted Iris address you enter, your Canvas
+      site and Instructure's file CDN when you import a course, and x.com when you save bookmarks.</li>
+  </ul>
+
+  <h2>What Clipper never does</h2>
+  <ul>
+    <li>It does not sell your data, share it with advertisers, or use it for creditworthiness or lending.</li>
+    <li>It does not use your data for anything unrelated to saving what you chose into Iris.</li>
+    <li>It does not run remote code. All code ships inside the extension package.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>Remove the extension and Chrome discards everything Clipper kept locally. Content you saved is yours, in your Iris
+  account, and you can delete it there at any time. To disconnect, use <em>Disconnect</em> in Clipper's settings.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:sujay.kolpuru@gmail.com">sujay.kolpuru@gmail.com</a>.</p>
+
+  <footer>
+    Iris Clipper · <a href="https://thinkwithiris.com">thinkwithiris.com</a>
+  </footer>
+</main>
+</body>
+</html>
